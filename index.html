@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Moje kanały</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 100px;
+      background: #ffffff;
+      perspective: 1000px;
+    }
+    .logo {
+      width: 120px;
+      height: 120px;
+      transform-style: preserve-3d;
+      animation: spin 4s linear infinite;
+      cursor: pointer;
+    }
+    .logo img {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+      backface-visibility: hidden;
+      position: absolute;
+    }
+    .logo img.back {
+      transform: rotateY(180deg);
+    }
+    @keyframes spin {
+      from { transform: rotateY(0deg); }
+      to { transform: rotateY(360deg); }
+    }
+  </style>
+</head>
+<body>
+  <a href="https://youtube.com/@2fonu" target="_blank" class="logo">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/b/b8/YouTube_Logo_2017.svg" alt="YouTube">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/b/b8/YouTube_Logo_2017.svg" alt="YouTube" class="back">
+  </a>
+
+  <a href="https://instagram.com/2fonu" target="_blank" class="logo">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Instagram">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Instagram" class="back">
+  </a>
+</body>
+</html>
